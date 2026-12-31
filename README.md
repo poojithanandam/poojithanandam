@@ -13,7 +13,7 @@
 | Area | Skills |
 |---|---|
 | Languages | Java, SQL, JavaScript, TypeScript |
-| Backend | Spring Boot, Spring Data JPA, Hibernate, REST APIs, Bean Validation, RabbitMQ |
+| Backend | Spring Boot,  REST APIs |
 | Frontend | React, Redux, React Router, Axios, HTML5, CSS3 |
 | Databases | SQL Server, MySQL |
 | DevOps and Monitoring | Jenkins, GitHub Actions, Graylog, Git |
